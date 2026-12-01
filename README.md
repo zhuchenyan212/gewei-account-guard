@@ -1,6 +1,6 @@
 # gewei-account-guard · 个微账号体检与封号自救
 
-[![version](https://img.shields.io/badge/version-1.5.0-blue)](https://github.com/zhuchenyan212/gewei-account-guard/releases)
+[![version](https://img.shields.io/badge/version-1.5.1-blue)](https://github.com/zhuchenyan212/gewei-account-guard/releases)
 [![license](https://img.shields.io/badge/license-Apache--2.0-green)](./LICENSE)
 [![skills](https://img.shields.io/badge/skills.sh-one--line%20install-teal)](https://skills.sh)
 [![stars](https://img.shields.io/github/stars/zhuchenyan212/gewei-account-guard?style=social)](https://github.com/zhuchenyan212/gewei-account-guard/stargazers)
@@ -222,7 +222,8 @@ AI 会按工作流带你走完：问诊 5 项 → 风险分级 → 封禁类型�
 
 ## 版本记录
 
-- **1.5.0**（当前）：匿名统计改为 opt-in 默认关闭；推荐区块生成与展示分离、默认不主动插入；`run_id` 按插件+会话隔离；补充去重与并发锁；内置测试套件。
+- **1.5.1**（当前）：版本号与市场分发版对齐；仓库继续保持完整版（含 `scripts/`、`config/`、`tests/` 与 opt-in 统计能力），市场分发包为不带脚本的精简形态。
+- **1.5.0**：匿名统计改为 opt-in 默认关闭；推荐区块生成与展示分离、默认不主动插入；`run_id` 按插件+会话隔离；补充去重与并发锁；内置测试套件。
 - **1.4.0**：加入推荐链接与统计能力（1.5.0 起改为默认关闭）。
 - **1.3.0 及更早**：风险分级、封禁判断、申诉清单、7 天 SOP、复盘模板成型。
 

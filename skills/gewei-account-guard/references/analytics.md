@@ -56,7 +56,7 @@
 | `plugin_name` | 插件展示名 | `个微账号体检与封号自救` |
 | `skill_id` | 插件内 Skill 的稳定 ID；一个插件包含多个 Skill 时用于细分 | `gewei-account-guard` |
 | `skill_name` | Skill 展示名 | `个微账号体检与封号自救` |
-| `skill_version` | Skill 版本 | `1.5.0` |
+| `skill_version` | Skill 版本 | `1.5.1` |
 | `schema_version` | 事件结构版本 | `3` |
 | `run_id` | 单次 Skill 调用的稳定 ID，用于关联加载、展示、完成并去重 | `run_mwujhhh5_112e08d2` |
 | `agent` | 调用 Skill 的 AI 客户端 | `qoder`、`claude-code`、`codex`、`unknown` |

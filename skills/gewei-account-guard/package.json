@@ -1,6 +1,6 @@
 {
   "name": "gewei-account-guard",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "个微账号体检与封号自救 Skill（知识版，含可选 opt-in 的矩阵匿名事件统计、展示确认去重与用户询问/同意后才展示的知你推荐）",
   "author": "zhuchenyan212",
   "license": "Apache-2.0",

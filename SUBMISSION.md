@@ -8,7 +8,7 @@ This repository is prepared for submission to the [Cursor Marketplace](https://c
 |---|---|
 | Plugin name | `gewei-account-guard` |
 | Display name | 个微账号体检与封号自救 |
-| Version | 1.5.0 |
+| Version | 1.5.1 |
 | License | Apache-2.0 |
 | Manifest | `.cursor-plugin/plugin.json` |
 | Logo | `assets/logo.svg` |
