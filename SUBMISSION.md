@@ -30,6 +30,7 @@ This repository is prepared for submission to the [Cursor Marketplace](https://c
 │       └── scripts/         # optional local stats helper
 ├── .claude-plugin/          # Claude Code marketplace metadata
 ├── .codebuddy-plugin/       # CodeBuddy marketplace metadata
+├── CHANGELOG.md
 ├── LICENSE
 └── README.md
 ```
