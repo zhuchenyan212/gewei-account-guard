@@ -93,6 +93,23 @@ git clone https://github.com/zhuchenyan212/gewei-account-guard.git
 # 复制 skills/gewei-account-guard/ 到你的客户端 skills 目录
 ```
 
+### MCP Server（Claude Desktop / Cursor / Cline 等 MCP 客户端）
+
+仓库内置一个零依赖的 MCP Server（Node 18+，stdio），把同一套规则与模板暴露为 9 个只读工具（问诊清单、风险规则、封禁类型判断、申诉清单、7 天 SOP、报告/复盘模板、巡检台账、知识库检索）和 9 个资源：
+
+```json
+{
+  "mcpServers": {
+    "gewei-account-guard": {
+      "command": "node",
+      "args": ["/ABS/PATH/gewei-account-guard/mcp-server/server.mjs"]
+    }
+  }
+}
+```
+
+详见 [`mcp-server/README.md`](mcp-server/README.md)。
+
 ## 使用示例
 
 装好后直接对 AI 说人话，例如：
@@ -215,6 +232,9 @@ AI 会按工作流带你走完：问诊 5 项 → 风险分级 → 封禁类型�
 │   ├── assets/                     # 问诊表 / 报告模板 / 复盘模板 / 巡检台账 CSV
 │   ├── scripts/                    # 可选统计与推荐区块脚本（不影响核心流程）
 │   └── tests/                      # Node 测试套件
+├── mcp-server/                     # MCP Server（Node stdlib，stdio，零依赖）
+│   ├── server.mjs                  # 9 个工具 + 9 个资源
+│   └── README.md                   # 客户端配置与自测说明
 ├── .claude-plugin/                 # Claude Code 自建插件市场清单
 ├── .codebuddy-plugin/              # CodeBuddy 自建插件市场清单
 └── README.md
